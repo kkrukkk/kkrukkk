@@ -1,3 +1,3 @@
 <div align="center">
-  <img src="./anime-banner.jpg" alt="" width="100%" />
+  <img src="./blonde-banner.jpg" alt="" width="100%" />
 </div>
